@@ -6886,8 +6886,8 @@ cc_prebuilt_library_shared {
                 "libcamxfdengine",
                 "libcamxstatscore",
                 "libsync",
-                "libmegface_vendor",
-                "libMegviiFacepp-0.5.2",
+                "libfacedet",
+                "libFaceDetectpp-0.5.2",
                 "libz",
                 "libdl",
                 "libc",
@@ -7926,7 +7926,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libMegviiFacepp-0.5.2",
+    name: "libFaceDetectpp-0.5.2",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -7934,10 +7934,10 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libMegviiFacepp-0.5.2.so",
+                "proprietary/vendor/lib64/libFaceDetectpp-0.5.2.so",
             ],
             shared_libs: [
-                "libmegface_vendor",
+                "libfacedet",
                 "libc",
                 "libm",
                 "libdl",
@@ -10464,8 +10464,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libmegface_vendor",
-    stem: "libmegface",
+    name: "libfacedet",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -10473,7 +10472,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libmegface.so",
+                "proprietary/vendor/lib64/libfacedet.so",
             ],
             shared_libs: [
                 "libm",
@@ -17133,7 +17132,7 @@ android_app_import {
     owner: "xiaomi",
     apk: "proprietary/vendor/app/CneApp/CneApp.apk",
     required: [
-        "CneApp.libvndfwk_detect_jni.qti_symlink",
+        "CneApp.libvndfwk_detect_jni.qti_vendor_symlink",
     ],
     certificate: "platform",
     dex_preopt: {
