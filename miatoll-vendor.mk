@@ -418,28 +418,36 @@ PRODUCT_PACKAGES += \
     aoc_audio_stereo_spatializer \
     btaudio_offload_if \
     audio.bluetooth_qti.default \
+    audio.primary.atoll:32 \
     vendor.qti.hardware.bluetooth_audio@2.0-impl \
     vendor.qti.hardware.bluetooth_audio@2.1-impl \
     libFileMux_proprietary \
+    liba2dpoffload:32 \
     libacdb-fts \
     libacdbloader \
     libacdbrtac \
     libadiertac \
     libadm \
     libaudcal \
+    libaudio_log_utils:32 \
     libaudioconfigstore \
     libaudioparsers \
+    libbatterylistener:32 \
     libbluetooth_audio_session_qti \
     libbluetooth_audio_session_qti_2_1 \
     libcapiv2svacnn \
     libcapiv2svarnn \
     libcapiv2vop \
+    libcomprcapture:32 \
     libdrc \
+    libexthwplugin:32 \
     libgcs-calwrapper \
     libgcs-ipc \
     libgcs-osal \
     libgcs \
+    libhdmiedid:32 \
     libhdmipassthru \
+    libhfp:32 \
     liblistensoundmodel2 \
     libmm-hdcpmgr \
     libmmrtpdecoder_proprietary \
@@ -447,7 +455,11 @@ PRODUCT_PACKAGES += \
     libmulawdec \
     libqcodec2 \
     libqtigef \
+    libsndmonitor:32 \
+    libspkrprot:32 \
+    libssrec:32 \
     libsurround_3mic_proc \
+    libtinycompress:32 \
     libwfdcodecv4l2_proprietary \
     libwfdcommonutils_proprietary \
     libwfdconfigutils_proprietary \
